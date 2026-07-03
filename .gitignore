@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtualenv
+venv/
+ENV/
+.env
+
+# Installer
+*.egg-info/
+*.egg
+
+# Database
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Environments
+.env
+.env.local
+.env.*
